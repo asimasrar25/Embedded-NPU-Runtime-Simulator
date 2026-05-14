@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/npu_tests[1]_tests.cmake")
+  include("C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/npu_tests[1]_tests.cmake")
+else()
+  add_test(npu_tests_NOT_BUILT npu_tests_NOT_BUILT)
+endif()

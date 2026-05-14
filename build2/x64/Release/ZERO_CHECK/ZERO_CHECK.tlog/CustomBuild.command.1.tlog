@@ -1,0 +1,10 @@
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\CMAKEFILES\EB9C4FC446D235F47972AB80C413A296\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator" "-BC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/npu_runtime.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

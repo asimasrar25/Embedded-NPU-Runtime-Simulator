@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\c5a218dea8b38dce92f4a8aa31ac226d\spdlog-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\7b22000639af60bf0b66c14f54af45f4\spdlog-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\7da3fd999550f13fb81f3f92ee00251b\spdlog-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-subbuild\CMakeFiles\spdlog-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DBC75621-62F9-3FA4-829F-7991F527F3BE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

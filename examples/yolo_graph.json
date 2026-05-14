@@ -1,0 +1,106 @@
+{
+  "name": "YOLO_Detection",
+  "nodes": [
+    {
+      "id": 1,
+      "op": "Conv2D",
+      "name": "backbone_conv1",
+      "input_shapes": [[1, 3, 416, 416]],
+      "output_shapes": [[1, 32, 208, 208]],
+      "attrs": {"kernel_size": [3, 3], "stride": [2, 2], "out_channels": 32}
+    },
+    {
+      "id": 2,
+      "op": "BatchNorm",
+      "name": "bn1",
+      "input_shapes": [[1, 32, 208, 208]],
+      "output_shapes": [[1, 32, 208, 208]]
+    },
+    {
+      "id": 3,
+      "op": "ReLU",
+      "name": "act1",
+      "input_shapes": [[1, 32, 208, 208]],
+      "output_shapes": [[1, 32, 208, 208]]
+    },
+    {
+      "id": 4,
+      "op": "Conv2D",
+      "name": "backbone_conv2",
+      "input_shapes": [[1, 32, 208, 208]],
+      "output_shapes": [[1, 64, 104, 104]],
+      "attrs": {"kernel_size": [3, 3], "stride": [2, 2], "out_channels": 64}
+    },
+    {
+      "id": 5,
+      "op": "BatchNorm",
+      "name": "bn2",
+      "input_shapes": [[1, 64, 104, 104]],
+      "output_shapes": [[1, 64, 104, 104]]
+    },
+    {
+      "id": 6,
+      "op": "ReLU",
+      "name": "act2",
+      "input_shapes": [[1, 64, 104, 104]],
+      "output_shapes": [[1, 64, 104, 104]]
+    },
+    {
+      "id": 7,
+      "op": "Conv2D",
+      "name": "backbone_conv3",
+      "input_shapes": [[1, 64, 104, 104]],
+      "output_shapes": [[1, 128, 52, 52]],
+      "attrs": {"kernel_size": [3, 3], "stride": [2, 2], "out_channels": 128}
+    },
+    {
+      "id": 8,
+      "op": "BatchNorm",
+      "name": "bn3",
+      "input_shapes": [[1, 128, 52, 52]],
+      "output_shapes": [[1, 128, 52, 52]]
+    },
+    {
+      "id": 9,
+      "op": "ReLU",
+      "name": "act3",
+      "input_shapes": [[1, 128, 52, 52]],
+      "output_shapes": [[1, 128, 52, 52]]
+    },
+    {
+      "id": 10,
+      "op": "Conv2D",
+      "name": "detect_conv",
+      "input_shapes": [[1, 128, 52, 52]],
+      "output_shapes": [[1, 255, 52, 52]],
+      "attrs": {"kernel_size": [1, 1], "stride": [1, 1], "out_channels": 255}
+    },
+    {
+      "id": 11,
+      "op": "Reshape",
+      "name": "detect_reshape",
+      "input_shapes": [[1, 255, 52, 52]],
+      "output_shapes": [[1, 3, 85, 52, 52]]
+    },
+    {
+      "id": 12,
+      "op": "Softmax",
+      "name": "detect_softmax",
+      "input_shapes": [[1, 3, 85, 52, 52]],
+      "output_shapes": [[1, 3, 85, 52, 52]]
+    }
+  ],
+  "edges": [
+    {"from": 1, "to": 2},
+    {"from": 2, "to": 3},
+    {"from": 3, "to": 4},
+    {"from": 4, "to": 5},
+    {"from": 5, "to": 6},
+    {"from": 6, "to": 7},
+    {"from": 7, "to": 8},
+    {"from": 8, "to": 9},
+    {"from": 9, "to": 10},
+    {"from": 10, "to": 11},
+    {"from": 11, "to": 12}
+  ]
+}

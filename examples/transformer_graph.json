@@ -1,0 +1,108 @@
+{
+  "name": "Transformer_Attention_Block",
+  "nodes": [
+    {
+      "id": 1,
+      "op": "MatMul",
+      "name": "query_proj",
+      "input_shapes": [[1, 128, 512]],
+      "output_shapes": [[1, 128, 512]],
+      "attrs": {"out_features": 512}
+    },
+    {
+      "id": 2,
+      "op": "MatMul",
+      "name": "key_proj",
+      "input_shapes": [[1, 128, 512]],
+      "output_shapes": [[1, 128, 512]],
+      "attrs": {"out_features": 512}
+    },
+    {
+      "id": 3,
+      "op": "MatMul",
+      "name": "value_proj",
+      "input_shapes": [[1, 128, 512]],
+      "output_shapes": [[1, 128, 512]],
+      "attrs": {"out_features": 512}
+    },
+    {
+      "id": 4,
+      "op": "MatMul",
+      "name": "attention_scores",
+      "input_shapes": [[1, 128, 512], [1, 512, 128]],
+      "output_shapes": [[1, 128, 128]],
+      "attrs": {"transpose_b": 1}
+    },
+    {
+      "id": 5,
+      "op": "Softmax",
+      "name": "attention_weights",
+      "input_shapes": [[1, 128, 128]],
+      "output_shapes": [[1, 128, 128]]
+    },
+    {
+      "id": 6,
+      "op": "MatMul",
+      "name": "attention_output",
+      "input_shapes": [[1, 128, 128], [1, 128, 512]],
+      "output_shapes": [[1, 128, 512]]
+    },
+    {
+      "id": 7,
+      "op": "Add",
+      "name": "residual_add",
+      "input_shapes": [[1, 128, 512], [1, 128, 512]],
+      "output_shapes": [[1, 128, 512]]
+    },
+    {
+      "id": 8,
+      "op": "BatchNorm",
+      "name": "layer_norm",
+      "input_shapes": [[1, 128, 512]],
+      "output_shapes": [[1, 128, 512]]
+    },
+    {
+      "id": 9,
+      "op": "MatMul",
+      "name": "ffn_linear1",
+      "input_shapes": [[1, 128, 512]],
+      "output_shapes": [[1, 128, 2048]],
+      "attrs": {"out_features": 2048}
+    },
+    {
+      "id": 10,
+      "op": "ReLU",
+      "name": "ffn_relu",
+      "input_shapes": [[1, 128, 2048]],
+      "output_shapes": [[1, 128, 2048]]
+    },
+    {
+      "id": 11,
+      "op": "MatMul",
+      "name": "ffn_linear2",
+      "input_shapes": [[1, 128, 2048]],
+      "output_shapes": [[1, 128, 512]],
+      "attrs": {"out_features": 512}
+    },
+    {
+      "id": 12,
+      "op": "Add",
+      "name": "ffn_residual_add",
+      "input_shapes": [[1, 128, 512], [1, 128, 512]],
+      "output_shapes": [[1, 128, 512]]
+    }
+  ],
+  "edges": [
+    {"from": 1, "to": 4},
+    {"from": 2, "to": 4},
+    {"from": 3, "to": 6},
+    {"from": 4, "to": 5},
+    {"from": 5, "to": 6},
+    {"from": 6, "to": 7},
+    {"from": 7, "to": 8},
+    {"from": 8, "to": 9},
+    {"from": 9, "to": 10},
+    {"from": 10, "to": 11},
+    {"from": 11, "to": 12}
+  ]
+}

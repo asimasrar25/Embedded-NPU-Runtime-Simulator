@@ -1,0 +1,461 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4EF7CEF2-AD9B-34CE-BC53-053DFD6E6875}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>npu_tests</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">npu_tests.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">npu_tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">npu_tests.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">npu_tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">npu_tests.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">npu_tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">npu_tests.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">npu_tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest/include" /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -D TEST_TARGET=npu_tests -D "TEST_EXECUTABLE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/Debug/npu_tests.exe" -D TEST_EXECUTOR= -D "TEST_WORKING_DIR=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests" -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=npu_tests_TESTS -D "CTEST_FILE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/npu_tests[1]_tests.cmake" -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/GoogleTestAddTests.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\src\core\Debug\npu_core.lib;..\src\memory\Debug\npu_memory.lib;..\src\dma\Debug\npu_dma.lib;..\src\graph\Debug\npu_graph.lib;..\src\scheduler\Debug\npu_scheduler.lib;..\src\runtime\Debug\npu_runtime_lib.lib;..\src\profiler\Debug\npu_profiler.lib;..\src\telemetry\Debug\npu_telemetry.lib;..\src\parser\Debug\npu_parser.lib;..\lib\Debug\gtest_main.lib;..\_deps\spdlog-build\Debug\spdlogd.lib;..\src\runtime\Debug\npu_runtime_lib.lib;..\src\memory\Debug\npu_memory.lib;..\src\dma\Debug\npu_dma.lib;..\src\scheduler\Debug\npu_scheduler.lib;..\src\graph\Debug\npu_graph.lib;..\src\core\Debug\npu_core.lib;..\_deps\spdlog-build\Debug\spdlogd.lib;..\lib\Debug\gtest.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/Debug/npu_tests.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/Debug/npu_tests.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest/include" /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ConformanceMode>true</ConformanceMode>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -D TEST_TARGET=npu_tests -D "TEST_EXECUTABLE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/Release/npu_tests.exe" -D TEST_EXECUTOR= -D "TEST_WORKING_DIR=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests" -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=npu_tests_TESTS -D "CTEST_FILE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/npu_tests[1]_tests.cmake" -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/GoogleTestAddTests.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\src\core\Release\npu_core.lib;..\src\memory\Release\npu_memory.lib;..\src\dma\Release\npu_dma.lib;..\src\graph\Release\npu_graph.lib;..\src\scheduler\Release\npu_scheduler.lib;..\src\runtime\Release\npu_runtime_lib.lib;..\src\profiler\Release\npu_profiler.lib;..\src\telemetry\Release\npu_telemetry.lib;..\src\parser\Release\npu_parser.lib;..\lib\Release\gtest_main.lib;..\_deps\spdlog-build\Release\spdlog.lib;..\src\runtime\Release\npu_runtime_lib.lib;..\src\memory\Release\npu_memory.lib;..\src\dma\Release\npu_dma.lib;..\src\scheduler\Release\npu_scheduler.lib;..\src\graph\Release\npu_graph.lib;..\src\core\Release\npu_core.lib;..\_deps\spdlog-build\Release\spdlog.lib;..\lib\Release\gtest.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/Release/npu_tests.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/Release/npu_tests.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest/include" /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ConformanceMode>true</ConformanceMode>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -D TEST_TARGET=npu_tests -D "TEST_EXECUTABLE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/MinSizeRel/npu_tests.exe" -D TEST_EXECUTOR= -D "TEST_WORKING_DIR=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests" -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=npu_tests_TESTS -D "CTEST_FILE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/npu_tests[1]_tests.cmake" -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/GoogleTestAddTests.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\src\core\MinSizeRel\npu_core.lib;..\src\memory\MinSizeRel\npu_memory.lib;..\src\dma\MinSizeRel\npu_dma.lib;..\src\graph\MinSizeRel\npu_graph.lib;..\src\scheduler\MinSizeRel\npu_scheduler.lib;..\src\runtime\MinSizeRel\npu_runtime_lib.lib;..\src\profiler\MinSizeRel\npu_profiler.lib;..\src\telemetry\MinSizeRel\npu_telemetry.lib;..\src\parser\MinSizeRel\npu_parser.lib;..\lib\MinSizeRel\gtest_main.lib;..\_deps\spdlog-build\MinSizeRel\spdlog.lib;..\src\runtime\MinSizeRel\npu_runtime_lib.lib;..\src\memory\MinSizeRel\npu_memory.lib;..\src\dma\MinSizeRel\npu_dma.lib;..\src\scheduler\MinSizeRel\npu_scheduler.lib;..\src\graph\MinSizeRel\npu_graph.lib;..\src\core\MinSizeRel\npu_core.lib;..\_deps\spdlog-build\MinSizeRel\spdlog.lib;..\lib\MinSizeRel\gtest.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/MinSizeRel/npu_tests.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/MinSizeRel/npu_tests.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest/include" /external:I "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-src/googletest" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NOMINMAX;SPDLOG_COMPILED_LIB;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest\include;C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -D TEST_TARGET=npu_tests -D "TEST_EXECUTABLE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/RelWithDebInfo/npu_tests.exe" -D TEST_EXECUTOR= -D "TEST_WORKING_DIR=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests" -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=npu_tests_TESTS -D "CTEST_FILE=C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/npu_tests[1]_tests.cmake" -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/GoogleTestAddTests.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\src\core\RelWithDebInfo\npu_core.lib;..\src\memory\RelWithDebInfo\npu_memory.lib;..\src\dma\RelWithDebInfo\npu_dma.lib;..\src\graph\RelWithDebInfo\npu_graph.lib;..\src\scheduler\RelWithDebInfo\npu_scheduler.lib;..\src\runtime\RelWithDebInfo\npu_runtime_lib.lib;..\src\profiler\RelWithDebInfo\npu_profiler.lib;..\src\telemetry\RelWithDebInfo\npu_telemetry.lib;..\src\parser\RelWithDebInfo\npu_parser.lib;..\lib\RelWithDebInfo\gtest_main.lib;..\_deps\spdlog-build\RelWithDebInfo\spdlog.lib;..\src\runtime\RelWithDebInfo\npu_runtime_lib.lib;..\src\memory\RelWithDebInfo\npu_memory.lib;..\src\dma\RelWithDebInfo\npu_dma.lib;..\src\scheduler\RelWithDebInfo\npu_scheduler.lib;..\src\graph\RelWithDebInfo\npu_graph.lib;..\src\core\RelWithDebInfo\npu_core.lib;..\_deps\spdlog-build\RelWithDebInfo\spdlog.lib;..\lib\RelWithDebInfo\gtest.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/RelWithDebInfo/npu_tests.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/RelWithDebInfo/npu_tests.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator" "-BC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2" --check-stamp-file "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GoogleTest.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator" "-BC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2" --check-stamp-file "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GoogleTest.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator" "-BC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2" --check-stamp-file "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GoogleTest.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator" "-BC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2" --check-stamp-file "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/tests/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GoogleTest.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_memory.cpp" />
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_graph.cpp" />
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_scheduler.cpp" />
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_dma.cpp" />
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_execution.cpp" />
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_parser.cpp" />
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_profiler.cpp" />
+    <Natvis Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\nlohmann_json.natvis">
+    </Natvis>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\ZERO_CHECK.vcxproj">
+      <Project>{1A6A49F9-9529-32E0-B2D9-D3E1C78235CE}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-build\googletest\gtest.vcxproj">
+      <Project>{C40CF7BF-3B97-3B8E-9418-4314A0C9F868}</Project>
+      <Name>gtest</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-build\googletest\gtest_main.vcxproj">
+      <Project>{DAB72540-AAFB-315C-8BCD-9FB2557211CC}</Project>
+      <Name>gtest_main</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\core\npu_core.vcxproj">
+      <Project>{EA7EA68F-F677-3704-8BCB-837DE82F74F1}</Project>
+      <Name>npu_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\dma\npu_dma.vcxproj">
+      <Project>{09C7C45E-D4AA-375C-998D-DA5051135834}</Project>
+      <Name>npu_dma</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\graph\npu_graph.vcxproj">
+      <Project>{730BB005-F765-32C2-A5CC-DB8F861F87D3}</Project>
+      <Name>npu_graph</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\memory\npu_memory.vcxproj">
+      <Project>{8A68347A-901E-3311-8806-69BB4D2EBFF3}</Project>
+      <Name>npu_memory</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\parser\npu_parser.vcxproj">
+      <Project>{060D26B4-79D7-38F4-AEA1-9ACB1D8DFADC}</Project>
+      <Name>npu_parser</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\profiler\npu_profiler.vcxproj">
+      <Project>{ADE8F87A-673B-3CBF-934F-E5D85E441885}</Project>
+      <Name>npu_profiler</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\runtime\npu_runtime_lib.vcxproj">
+      <Project>{6031D867-CE23-379D-94BE-56660DBEDC04}</Project>
+      <Name>npu_runtime_lib</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\scheduler\npu_scheduler.vcxproj">
+      <Project>{5EFFE022-A69B-37D2-AE33-2CFA8DADCFA4}</Project>
+      <Name>npu_scheduler</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\src\telemetry\npu_telemetry.vcxproj">
+      <Project>{45F3E978-BF8A-38A2-8440-68C3F1BD3955}</Project>
+      <Name>npu_telemetry</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-build\spdlog.vcxproj">
+      <Project>{140C5F58-FDC1-3B1E-9162-951BDF44A561}</Project>
+      <Name>spdlog</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

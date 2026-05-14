@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_memory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_graph.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_scheduler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_dma.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_execution.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_parser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\test_profiler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\tests\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-src\nlohmann_json.natvis" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{A3F0F62C-15F6-3821-94B0-996A99AAC1F9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

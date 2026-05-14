@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\92681440e037d9c149aaace10151534e\googletest-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\5745fc34795667589fa9cf0ab8d77f8d\googletest-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\387335ec144cb27eb865d8e4f1e5ace0\googletest-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\googletest-subbuild\CMakeFiles\googletest-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5E489EA0-086F-3A6B-8D2A-BD6790F38ABB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

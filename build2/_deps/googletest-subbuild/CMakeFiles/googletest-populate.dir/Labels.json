@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/387335ec144cb27eb865d8e4f1e5ace0/googletest-populate.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/5745fc34795667589fa9cf0ab8d77f8d/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/googletest-subbuild/CMakeFiles/92681440e037d9c149aaace10151534e/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\879e29215567f9e74c323fa1518c64c5\nlohmann_json-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\7464d96cc23ad58c2ddcd600f6d5bb1c\nlohmann_json-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\3734f40e46568f528b7ca6c59b4695a3\nlohmann_json-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\nlohmann_json-subbuild\CMakeFiles\nlohmann_json-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3D38B21F-C064-3E48-9B68-604EF1115A1B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

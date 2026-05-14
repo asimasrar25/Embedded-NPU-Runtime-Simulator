@@ -1,0 +1,150 @@
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/tmp/spdlog-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/tmp/spdlog-populate-gitclone.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-UPDATE.RULE
+setlocal
+cd "C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-src"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/tmp/spdlog-populate-gitupdate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-CONFIGURE.RULE
+setlocal
+cd "C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-BUILD.RULE
+setlocal
+cd "C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-INSTALL.RULE
+setlocal
+cd "C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\C5A218DEA8B38DCE92F4A8AA31AC226D\SPDLOG-POPULATE-TEST.RULE
+setlocal
+cd "C:\Users\aasrar\Downloads\Embedded AI Accelerator Runtime Simulator\build2\_deps\spdlog-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\7B22000639AF60BF0B66C14F54AF45F4\SPDLOG-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/CMakeFiles/Debug/spdlog-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/Debug/spdlog-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKEFILES\7DA3FD999550F13FB81F3F92EE00251B\SPDLOG-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AASRAR\DOWNLOADS\EMBEDDED AI ACCELERATOR RUNTIME SIMULATOR\BUILD2\_DEPS\SPDLOG-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild" "-BC:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild" --check-stamp-file "C:/Users/aasrar/Downloads/Embedded AI Accelerator Runtime Simulator/build2/_deps/spdlog-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
